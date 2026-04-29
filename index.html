@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gemes Buat Kamu 🤍</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #ffd6e0, #d6e6ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+}
+
+.container {
+  background: rgba(255,255,255,0.7);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  background: #ff8fab;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.emoji {
+  font-size: 60px;
+  margin-top: 20px;
+}
+
+.text {
+  margin-top: 10px;
+  font-size: 18px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>nii buat kamuu hehe! 😁</h1>
+  <button onclick="generate()">Klik aku</button>
+
+  <div class="emoji" id="emoji">🐱</div>
+  <div class="text" id="text">aku di sini ya 🤍</div>
+</div>
+
+<script>
+const emojis = ["🐱","🐰","🐶","🐻","🐼","🐹","🐯","🦊","🐨"];
+const texts = [
+  "ini hewan lucu lagi dukung kamu 🥺",
+  "kamu kuat banget lohhh 🤍",
+  "gapapa kok kalo kmu ngerasa cape",
+  "aku di sini nemenin kamu",
+  "meskii hari ini beratt kmu bisa cerita sama aku",
+  "senyum dikit dong ceilah SKJDJDSKHK😆",
+  "peluk jauhh buat kamu 🫂",
+  "semuanya bakal baik baikk saja elennn",
+  "kamu ga sendirian dan jangann sedih2 lagii yaa"
+];
+
+function generate() {
+  const randomEmoji = emojis[Math.floor(Math.random() * emojis.length)];
+  const randomText = texts[Math.floor(Math.random() * texts.length)];
+
+  document.getElementById("emoji").innerText = randomEmoji;
+  document.getElementById("text").innerText = randomText;
+}
+</script>
+
+</body>
+</html>
